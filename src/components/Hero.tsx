@@ -1,0 +1,80 @@
+import { Button } from "@/components/ui/button";
+import { Scale, Shield, Award } from "lucide-react";
+
+const Hero = () => {
+  const scrollToSection = (id: string) => {
+    const element = document.getElementById(id);
+    if (element) {
+      const offset = 80;
+      const elementPosition = element.getBoundingClientRect().top;
+      const offsetPosition = elementPosition + window.pageYOffset - offset;
+      window.scrollTo({ top: offsetPosition, behavior: "smooth" });
+    }
+  };
+
+  return (
+    <section id="hero" className="relative pt-32 pb-20 px-4 overflow-hidden">
+      <div className="absolute inset-0 bg-gradient-to-br from-primary/5 via-background to-accent/5" />
+      
+      <div className="container mx-auto relative z-10">
+        <div className="max-w-4xl mx-auto text-center">
+          <div className="mb-8 animate-fade-in">
+            <img 
+              src="/logo.png" 
+              alt="Arlindo Antonio Bolzan Advogados Associados" 
+              className="h-32 w-auto mx-auto mb-6"
+            />
+          </div>
+
+          <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-foreground mb-6 animate-fade-in">
+            Arlindo Antonio Bolzan Advogados Associados
+          </h1>
+
+          <h2 className="text-xl md:text-2xl text-muted-foreground mb-8 animate-fade-in">
+            Excelência em direito previdenciário desde 1986, defendendo seus direitos com tradição, ética e comprometimento
+          </h2>
+
+          <div className="flex flex-col sm:flex-row gap-4 justify-center mb-12 animate-fade-in">
+            <Button 
+              size="lg"
+              onClick={() => scrollToSection("contato")}
+              className="bg-primary text-primary-foreground hover:bg-primary/90 shadow-lg"
+            >
+              Entre em contato
+            </Button>
+            <Button 
+              size="lg"
+              variant="outline"
+              onClick={() => scrollToSection("sobre")}
+              className="border-primary/60 text-primary hover:bg-primary/10"
+            >
+              Conheça nossa história
+            </Button>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-3xl mx-auto animate-fade-in">
+            <div className="flex flex-col items-center p-6 rounded-lg bg-card border border-border shadow-sm hover:shadow-md transition-shadow">
+              <Scale className="h-10 w-10 text-primary mb-3" />
+              <h3 className="font-semibold text-card-foreground mb-2">Tradição</h3>
+              <p className="text-sm text-muted-foreground text-center">Mais de 35 anos de experiência</p>
+            </div>
+            
+            <div className="flex flex-col items-center p-6 rounded-lg bg-card border border-border shadow-sm hover:shadow-md transition-shadow">
+              <Shield className="h-10 w-10 text-primary mb-3" />
+              <h3 className="font-semibold text-card-foreground mb-2">Ética</h3>
+              <p className="text-sm text-muted-foreground text-center">Transparência e integridade</p>
+            </div>
+            
+            <div className="flex flex-col items-center p-6 rounded-lg bg-card border border-border shadow-sm hover:shadow-md transition-shadow">
+              <Award className="h-10 w-10 text-primary mb-3" />
+              <h3 className="font-semibold text-card-foreground mb-2">Excelência</h3>
+              <p className="text-sm text-muted-foreground text-center">Comprometimento total</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+};
+
+export default Hero;
