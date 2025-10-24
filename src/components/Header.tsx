@@ -38,11 +38,11 @@ const Header = () => {
         isScrolled ? "bg-background/95 backdrop-blur-md shadow-md" : "bg-background"
       }`}
     >
-      <div className="container mx-auto px-4">
-        <div className="flex items-center justify-between h-20">
-          <div className="flex items-center space-x-3">
-            <img src="/logo.png" alt="Arlindo Antonio Bolzan Advogados Associados" className="h-12 w-auto" />
-            <div className="hidden md:block">
+      <div className="container mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="flex items-center justify-between h-16 sm:h-20">
+          <div className="flex items-center space-x-2 sm:space-x-3">
+            <img src="/logo.png" alt="Arlindo Antonio Bolzan Advogados Associados" className="h-10 sm:h-12 w-auto" />
+            <div className="hidden lg:block">
               <p className="text-sm font-semibold text-foreground">Arlindo Antonio Bolzan</p>
               <p className="text-xs text-muted-foreground">Advogados Associados</p>
             </div>

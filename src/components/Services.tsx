@@ -36,28 +36,28 @@ const Services = () => {
   ];
 
   return (
-    <section id="areas" className="py-20 px-4">
+    <section id="areas" className="py-12 sm:py-16 lg:py-20 px-4 sm:px-6 lg:px-8">
       <div className="container mx-auto">
         <div className="max-w-6xl mx-auto">
-          <div className="text-center mb-16">
-            <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-4">Áreas de atuação</h2>
-            <div className="w-20 h-1 bg-primary mx-auto mb-6"></div>
-            <p className="text-lg text-muted-foreground max-w-3xl mx-auto">
+          <div className="text-center mb-10 sm:mb-12 lg:mb-16">
+            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-foreground mb-3 sm:mb-4">Áreas de atuação</h2>
+            <div className="w-16 sm:w-20 h-1 bg-primary mx-auto mb-4 sm:mb-6"></div>
+            <p className="text-base sm:text-lg text-muted-foreground max-w-3xl mx-auto px-4">
               O escritório Arlindo Antonio Bolzan Advogados Associados atua de forma destacada no Direito Previdenciário, área que representa sua principal especialização desde a fundação, em 1986, com ampla experiência em demandas relacionadas ao Regime Geral de Previdência Social.
             </p>
           </div>
 
-          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6 mb-12">
+          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6 mb-8 sm:mb-12">
             {services.map((service, index) => {
               const Icon = service.icon;
               return (
                 <Card key={index} className="border-border hover:shadow-lg transition-all duration-300 hover:-translate-y-1">
-                  <CardHeader>
-                    <Icon className="h-12 w-12 text-primary mb-3" />
-                    <CardTitle className="text-xl">{service.title}</CardTitle>
+                  <CardHeader className="p-4 sm:p-6">
+                    <Icon className="h-10 w-10 sm:h-12 sm:w-12 text-primary mb-2 sm:mb-3" />
+                    <CardTitle className="text-lg sm:text-xl">{service.title}</CardTitle>
                   </CardHeader>
-                  <CardContent>
-                    <CardDescription className="text-muted-foreground leading-relaxed">
+                  <CardContent className="p-4 sm:p-6 pt-0">
+                    <CardDescription className="text-sm sm:text-base text-muted-foreground leading-relaxed">
                       {service.description}
                     </CardDescription>
                   </CardContent>
@@ -66,9 +66,9 @@ const Services = () => {
             })}
           </div>
 
-          <div className="bg-card rounded-xl shadow-md p-8 border border-border">
-            <h3 className="text-xl font-semibold text-card-foreground mb-4 text-center">Assessoria jurídica completa</h3>
-            <p className="text-muted-foreground leading-relaxed text-center max-w-3xl mx-auto">
+          <div className="bg-card rounded-xl shadow-md p-6 sm:p-8 border border-border">
+            <h3 className="text-lg sm:text-xl font-semibold text-card-foreground mb-3 sm:mb-4 text-center">Assessoria jurídica completa</h3>
+            <p className="text-sm sm:text-base text-muted-foreground leading-relaxed text-center max-w-3xl mx-auto">
               Ao longo dos anos, expandimos nossa atuação para oferecer assessoria jurídica completa, sempre com o objetivo de atender às necessidades específicas de cada cliente, com ética, dedicação e excelência técnica.
             </p>
           </div>

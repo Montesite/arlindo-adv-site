@@ -3,38 +3,38 @@ import { Button } from "@/components/ui/button";
 
 const Contact = () => {
   return (
-    <section id="contato" className="py-20 px-4 bg-muted/30">
+    <section id="contato" className="py-12 sm:py-16 lg:py-20 px-4 sm:px-6 lg:px-8 bg-muted/30">
       <div className="container mx-auto">
         <div className="max-w-5xl mx-auto">
-          <div className="text-center mb-16">
-            <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-4">Entre em contato</h2>
-            <div className="w-20 h-1 bg-primary mx-auto mb-6"></div>
-            <p className="text-lg text-muted-foreground">
+          <div className="text-center mb-10 sm:mb-12 lg:mb-16">
+            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-foreground mb-3 sm:mb-4">Entre em contato</h2>
+            <div className="w-16 sm:w-20 h-1 bg-primary mx-auto mb-4 sm:mb-6"></div>
+            <p className="text-base sm:text-lg text-muted-foreground px-4">
               Estamos prontos para atender você e defender seus direitos previdenciários
             </p>
           </div>
 
-          <div className="grid md:grid-cols-2 gap-8">
-            <div className="space-y-6">
-              <div className="bg-card rounded-xl shadow-md p-6 border border-border">
-                <div className="flex items-start gap-4">
-                  <MapPin className="h-6 w-6 text-primary flex-shrink-0 mt-1" />
+          <div className="grid lg:grid-cols-2 gap-6 sm:gap-8">
+            <div className="space-y-4 sm:space-y-6">
+              <div className="bg-card rounded-xl shadow-md p-4 sm:p-6 border border-border">
+                <div className="flex items-start gap-3 sm:gap-4">
+                  <MapPin className="h-5 w-5 sm:h-6 sm:w-6 text-primary flex-shrink-0 mt-1" />
                   <div>
-                    <h3 className="font-semibold text-card-foreground mb-2">Endereço</h3>
-                    <p className="text-muted-foreground">Rua Marechal Floriano Peixoto, 1394</p>
-                    <p className="text-muted-foreground">Santa Maria - RS</p>
+                    <h3 className="text-sm sm:text-base font-semibold text-card-foreground mb-1 sm:mb-2">Endereço</h3>
+                    <p className="text-sm sm:text-base text-muted-foreground">Rua Marechal Floriano Peixoto, 1394</p>
+                    <p className="text-sm sm:text-base text-muted-foreground">Santa Maria - RS</p>
                   </div>
                 </div>
               </div>
 
-              <div className="bg-card rounded-xl shadow-md p-6 border border-border">
-                <div className="flex items-start gap-4">
-                  <Phone className="h-6 w-6 text-primary flex-shrink-0 mt-1" />
+              <div className="bg-card rounded-xl shadow-md p-4 sm:p-6 border border-border">
+                <div className="flex items-start gap-3 sm:gap-4">
+                  <Phone className="h-5 w-5 sm:h-6 sm:w-6 text-primary flex-shrink-0 mt-1" />
                   <div>
-                    <h3 className="font-semibold text-card-foreground mb-2">Telefone</h3>
+                    <h3 className="text-sm sm:text-base font-semibold text-card-foreground mb-1 sm:mb-2">Telefone</h3>
                     <a 
                       href="tel:+555532217525" 
-                      className="text-muted-foreground hover:text-primary transition-colors"
+                      className="text-sm sm:text-base text-muted-foreground hover:text-primary transition-colors"
                     >
                       (55) 3221.7525
                     </a>
@@ -42,14 +42,14 @@ const Contact = () => {
                 </div>
               </div>
 
-              <div className="bg-card rounded-xl shadow-md p-6 border border-border">
-                <div className="flex items-start gap-4">
-                  <Mail className="h-6 w-6 text-primary flex-shrink-0 mt-1" />
+              <div className="bg-card rounded-xl shadow-md p-4 sm:p-6 border border-border">
+                <div className="flex items-start gap-3 sm:gap-4">
+                  <Mail className="h-5 w-5 sm:h-6 sm:w-6 text-primary flex-shrink-0 mt-1" />
                   <div>
-                    <h3 className="font-semibold text-card-foreground mb-2">E-mail</h3>
+                    <h3 className="text-sm sm:text-base font-semibold text-card-foreground mb-1 sm:mb-2">E-mail</h3>
                     <a 
                       href="mailto:aabolzan.advogados@gmail.com" 
-                      className="text-muted-foreground hover:text-primary transition-colors break-all"
+                      className="text-sm sm:text-base text-muted-foreground hover:text-primary transition-colors break-all"
                     >
                       aabolzan.advogados@gmail.com
                     </a>
@@ -57,21 +57,21 @@ const Contact = () => {
                 </div>
               </div>
 
-              <div className="bg-card rounded-xl shadow-md p-6 border border-border">
-                <div className="flex items-start gap-4">
-                  <Clock className="h-6 w-6 text-primary flex-shrink-0 mt-1" />
+              <div className="bg-card rounded-xl shadow-md p-4 sm:p-6 border border-border">
+                <div className="flex items-start gap-3 sm:gap-4">
+                  <Clock className="h-5 w-5 sm:h-6 sm:w-6 text-primary flex-shrink-0 mt-1" />
                   <div>
-                    <h3 className="font-semibold text-card-foreground mb-2">Horário de atendimento</h3>
-                    <p className="text-muted-foreground">Segunda a sexta</p>
-                    <p className="text-muted-foreground">08:00 às 11:30 e 13:30 às 17:30</p>
+                    <h3 className="text-sm sm:text-base font-semibold text-card-foreground mb-1 sm:mb-2">Horário de atendimento</h3>
+                    <p className="text-sm sm:text-base text-muted-foreground">Segunda a sexta</p>
+                    <p className="text-sm sm:text-base text-muted-foreground">08:00 às 11:30 e 13:30 às 17:30</p>
                   </div>
                 </div>
               </div>
             </div>
 
-            <div className="bg-card rounded-xl shadow-md p-8 border border-border flex flex-col justify-center">
-              <h3 className="text-2xl font-semibold text-card-foreground mb-6">Agende uma consulta</h3>
-              <p className="text-muted-foreground mb-6 leading-relaxed">
+            <div className="bg-card rounded-xl shadow-md p-6 sm:p-8 border border-border flex flex-col justify-center">
+              <h3 className="text-xl sm:text-2xl font-semibold text-card-foreground mb-4 sm:mb-6">Agende uma consulta</h3>
+              <p className="text-sm sm:text-base text-muted-foreground mb-4 sm:mb-6 leading-relaxed">
                 Nossa equipe está pronta para analisar seu caso e oferecer a melhor solução jurídica para seus direitos previdenciários. Entre em contato conosco para agendar uma consulta.
               </p>
               <div className="space-y-4">
