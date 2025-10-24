@@ -1,4 +1,5 @@
 import { History, Users, Target } from "lucide-react";
+import aboutImage from "@/assets/about-section.jpg";
 
 const About = () => {
   return (
@@ -41,7 +42,7 @@ const About = () => {
             </div>
           </div>
 
-          <div className="grid sm:grid-cols-2 gap-4 sm:gap-6">
+          <div className="grid sm:grid-cols-2 gap-4 sm:gap-6 mb-8">
             <div className="bg-card rounded-xl shadow-md p-6 sm:p-8 border border-border">
               <Target className="h-8 w-8 sm:h-10 sm:w-10 text-primary mb-3 sm:mb-4" />
               <h3 className="text-lg sm:text-xl font-semibold text-card-foreground mb-2 sm:mb-3">Missão</h3>
@@ -57,6 +58,15 @@ const About = () => {
                 Ser reconhecido como um escritório de advocacia de referência regional em direito previdenciário, pela qualidade técnica, comprometimento ético e atendimento humanizado.
               </p>
             </div>
+          </div>
+
+          {/* Imagem decorativa */}
+          <div className="mb-8 rounded-xl overflow-hidden shadow-lg">
+            <img 
+              src={aboutImage} 
+              alt="Documentos previdenciários e materiais de trabalho"
+              className="w-full h-48 sm:h-64 lg:h-80 object-cover"
+            />
           </div>
 
           <div className="bg-card rounded-xl shadow-md p-6 sm:p-8 mt-4 sm:mt-6 border border-border">

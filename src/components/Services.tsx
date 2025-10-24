@@ -1,5 +1,6 @@
 import { FileText, Briefcase, UserCheck, Clock, Heart, Landmark } from "lucide-react";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
+import servicesImage from "@/assets/services-icon.jpg";
 
 const Services = () => {
   const services = [
@@ -42,6 +43,16 @@ const Services = () => {
           <div className="text-center mb-10 sm:mb-12 lg:mb-16">
             <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-foreground mb-3 sm:mb-4">Áreas de atuação</h2>
             <div className="w-16 sm:w-20 h-1 bg-primary mx-auto mb-4 sm:mb-6"></div>
+            
+            {/* Imagem decorativa */}
+            <div className="mb-6 rounded-xl overflow-hidden shadow-lg max-w-2xl mx-auto">
+              <img 
+                src={servicesImage} 
+                alt="Martelo da justiça e livros jurídicos"
+                className="w-full h-32 sm:h-40 lg:h-48 object-cover"
+              />
+            </div>
+            
             <p className="text-base sm:text-lg text-muted-foreground max-w-3xl mx-auto px-4">
               O escritório Arlindo Antonio Bolzan Advogados Associados atua de forma destacada no Direito Previdenciário, área que representa sua principal especialização desde a fundação, em 1986, com ampla experiência em demandas relacionadas ao Regime Geral de Previdência Social.
             </p>

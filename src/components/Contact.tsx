@@ -1,5 +1,6 @@
 import { MapPin, Phone, Mail, Clock } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import contactImage from "@/assets/contact-section.jpg";
 
 const Contact = () => {
   return (
@@ -9,6 +10,16 @@ const Contact = () => {
           <div className="text-center mb-10 sm:mb-12 lg:mb-16">
             <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-foreground mb-3 sm:mb-4">Entre em contato</h2>
             <div className="w-16 sm:w-20 h-1 bg-primary mx-auto mb-4 sm:mb-6"></div>
+            
+            {/* Imagem decorativa */}
+            <div className="mb-6 rounded-xl overflow-hidden shadow-lg max-w-3xl mx-auto">
+              <img 
+                src={contactImage} 
+                alt="Escritório de advocacia profissional"
+                className="w-full h-40 sm:h-48 lg:h-56 object-cover"
+              />
+            </div>
+            
             <p className="text-base sm:text-lg text-muted-foreground px-4">
               Estamos prontos para atender você e defender seus direitos previdenciários
             </p>
