@@ -1,7 +1,8 @@
-import { FileText, Briefcase, UserCheck, Clock, Heart, Landmark, MessageCircle } from "lucide-react";
+import { FileText, Briefcase, UserCheck, Clock, Heart, Landmark } from "lucide-react";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import servicesImage from "@/assets/services-icon.jpg";
+import whatsappIcon from "@/assets/whatsapp-icon.png";
 
 const Services = () => {
   const services = [
@@ -93,8 +94,9 @@ const Services = () => {
                   href="https://wa.me/555532217525?text=Olá!%20Gostaria%20de%20mais%20informações%20sobre%20os%20serviços."
                   target="_blank"
                   rel="noopener noreferrer"
+                  className="flex items-center"
                 >
-                  <MessageCircle className="mr-2 h-5 w-5" />
+                  <img src={whatsappIcon} alt="WhatsApp" className="mr-2 h-5 w-5" />
                   Tire suas dúvidas no WhatsApp
                 </a>
               </Button>

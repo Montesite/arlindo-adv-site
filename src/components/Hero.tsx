@@ -1,6 +1,7 @@
 import { Button } from "@/components/ui/button";
-import { Scale, Shield, Award, MessageCircle } from "lucide-react";
+import { Scale, Shield, Award } from "lucide-react";
 import heroBackground from "@/assets/hero-background.jpg";
+import whatsappIcon from "@/assets/whatsapp-icon.png";
 
 const Hero = () => {
   const scrollToSection = (id: string) => {
@@ -49,8 +50,9 @@ const Hero = () => {
                 href="https://wa.me/555532217525?text=Olá!%20Gostaria%20de%20falar%20sobre%20serviços%20de%20advocacia%20previdenciária."
                 target="_blank"
                 rel="noopener noreferrer"
+                className="flex items-center"
               >
-                <MessageCircle className="mr-2 h-5 w-5" />
+                <img src={whatsappIcon} alt="WhatsApp" className="mr-2 h-5 w-5" />
                 Fale conosco no WhatsApp
               </a>
             </Button>

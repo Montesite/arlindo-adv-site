@@ -1,6 +1,7 @@
-import { MapPin, Phone, Mail, Clock, MessageCircle } from "lucide-react";
+import { MapPin, Phone, Mail, Clock } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import contactImage from "@/assets/contact-section.jpg";
+import whatsappIcon from "@/assets/whatsapp-icon.png";
 
 const Contact = () => {
   return (
@@ -95,8 +96,9 @@ const Contact = () => {
                     href="https://wa.me/555532217525?text=Olá!%20Gostaria%20de%20agendar%20uma%20consulta."
                     target="_blank"
                     rel="noopener noreferrer"
+                    className="flex items-center justify-center"
                   >
-                    <MessageCircle className="mr-2 h-5 w-5" />
+                    <img src={whatsappIcon} alt="WhatsApp" className="mr-2 h-5 w-5" />
                     WhatsApp
                   </a>
                 </Button>
