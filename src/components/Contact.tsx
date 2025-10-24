@@ -1,4 +1,4 @@
-import { MapPin, Phone, Mail, Clock } from "lucide-react";
+import { MapPin, Phone, Mail, Clock, MessageCircle } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import contactImage from "@/assets/contact-section.jpg";
 
@@ -87,11 +87,26 @@ const Contact = () => {
               </p>
               <div className="space-y-4">
                 <Button 
+                  className="w-full bg-[#25D366] text-white hover:bg-[#20BA5A]"
+                  size="lg"
+                  asChild
+                >
+                  <a 
+                    href="https://wa.me/555532217525?text=Olá!%20Gostaria%20de%20agendar%20uma%20consulta."
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <MessageCircle className="mr-2 h-5 w-5" />
+                    WhatsApp
+                  </a>
+                </Button>
+                <Button 
                   className="w-full bg-primary text-primary-foreground hover:bg-primary/90"
                   size="lg"
                   asChild
                 >
                   <a href="tel:+555532217525">
+                    <Phone className="mr-2 h-5 w-5" />
                     Ligar agora
                   </a>
                 </Button>
@@ -102,6 +117,7 @@ const Contact = () => {
                   asChild
                 >
                   <a href="mailto:aabolzan.advogados@gmail.com">
+                    <Mail className="mr-2 h-5 w-5" />
                     Enviar e-mail
                   </a>
                 </Button>

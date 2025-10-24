@@ -1,5 +1,5 @@
 import { Button } from "@/components/ui/button";
-import { Scale, Shield, Award } from "lucide-react";
+import { Scale, Shield, Award, MessageCircle } from "lucide-react";
 import heroBackground from "@/assets/hero-background.jpg";
 
 const Hero = () => {
@@ -42,10 +42,17 @@ const Hero = () => {
           <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 justify-center mb-8 sm:mb-12 animate-fade-in px-2">
             <Button 
               size="lg"
-              onClick={() => scrollToSection("contato")}
-              className="bg-primary text-primary-foreground hover:bg-primary/90 shadow-lg"
+              asChild
+              className="bg-[#25D366] text-white hover:bg-[#20BA5A] shadow-lg"
             >
-              Entre em contato
+              <a 
+                href="https://wa.me/555532217525?text=Olá!%20Gostaria%20de%20falar%20sobre%20serviços%20de%20advocacia%20previdenciária."
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <MessageCircle className="mr-2 h-5 w-5" />
+                Fale conosco no WhatsApp
+              </a>
             </Button>
             <Button 
               size="lg"

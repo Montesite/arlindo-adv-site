@@ -1,5 +1,6 @@
-import { FileText, Briefcase, UserCheck, Clock, Heart, Landmark } from "lucide-react";
+import { FileText, Briefcase, UserCheck, Clock, Heart, Landmark, MessageCircle } from "lucide-react";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
+import { Button } from "@/components/ui/button";
 import servicesImage from "@/assets/services-icon.jpg";
 
 const Services = () => {
@@ -79,9 +80,25 @@ const Services = () => {
 
           <div className="bg-card rounded-xl shadow-md p-6 sm:p-8 border border-border">
             <h3 className="text-lg sm:text-xl font-semibold text-card-foreground mb-3 sm:mb-4 text-center">Assessoria jurídica completa</h3>
-            <p className="text-sm sm:text-base text-muted-foreground leading-relaxed text-center max-w-3xl mx-auto">
+            <p className="text-sm sm:text-base text-muted-foreground leading-relaxed text-center max-w-3xl mx-auto mb-6">
               Ao longo dos anos, expandimos nossa atuação para oferecer assessoria jurídica completa, sempre com o objetivo de atender às necessidades específicas de cada cliente, com ética, dedicação e excelência técnica.
             </p>
+            <div className="flex justify-center">
+              <Button 
+                className="bg-[#25D366] text-white hover:bg-[#20BA5A]"
+                size="lg"
+                asChild
+              >
+                <a 
+                  href="https://wa.me/555532217525?text=Olá!%20Gostaria%20de%20mais%20informações%20sobre%20os%20serviços."
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <MessageCircle className="mr-2 h-5 w-5" />
+                  Tire suas dúvidas no WhatsApp
+                </a>
+              </Button>
+            </div>
           </div>
         </div>
       </div>
