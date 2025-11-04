@@ -3,18 +3,18 @@ import aboutImage from "@/assets/about-section.jpg";
 
 const About = () => {
   return (
-    <section id="sobre" className="py-12 sm:py-16 lg:py-20 px-4 sm:px-6 lg:px-8 bg-muted/30">
+    <section id="sobre" className="py-10 sm:py-12 md:py-16 lg:py-20 px-4 sm:px-6 lg:px-8 bg-muted/30">
       <div className="container mx-auto">
         <div className="max-w-4xl mx-auto">
-          <div className="text-center mb-10 sm:mb-12 lg:mb-16">
-            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-foreground mb-3 sm:mb-4">Nossa história</h2>
-            <div className="w-16 sm:w-20 h-1 bg-primary mx-auto mb-4 sm:mb-6"></div>
-            <p className="text-base sm:text-lg text-muted-foreground px-4">
+          <div className="text-center mb-8 sm:mb-10 md:mb-12 lg:mb-16">
+            <h2 className="text-xl sm:text-2xl md:text-3xl lg:text-4xl font-bold text-foreground mb-3 sm:mb-4">Nossa história</h2>
+            <div className="w-12 sm:w-16 md:w-20 h-1 bg-primary mx-auto mb-3 sm:mb-4 md:mb-6"></div>
+            <p className="text-sm sm:text-base md:text-lg text-muted-foreground px-4">
               Uma trajetória de mais de três décadas dedicada à defesa dos direitos previdenciários
             </p>
           </div>
 
-          <div className="bg-card rounded-xl shadow-lg p-6 sm:p-8 lg:p-12 mb-8 sm:mb-12 border border-border">
+          <div className="bg-card rounded-xl shadow-lg p-5 sm:p-6 md:p-8 lg:p-10 xl:p-12 mb-6 sm:mb-8 md:mb-10 lg:mb-12 border border-border">
             <div className="flex items-start gap-3 sm:gap-4 mb-6">
               <History className="h-6 w-6 sm:h-8 sm:w-8 text-primary flex-shrink-0 mt-1" />
               <div>
@@ -42,8 +42,8 @@ const About = () => {
             </div>
           </div>
 
-          <div className="grid sm:grid-cols-2 gap-4 sm:gap-6 mb-8">
-            <div className="bg-card rounded-xl shadow-md p-6 sm:p-8 border border-border">
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-5 md:gap-6 mb-6 sm:mb-8">
+            <div className="bg-card rounded-xl shadow-md p-5 sm:p-6 md:p-8 border border-border">
               <Target className="h-8 w-8 sm:h-10 sm:w-10 text-primary mb-3 sm:mb-4" />
               <h3 className="text-lg sm:text-xl font-semibold text-card-foreground mb-2 sm:mb-3">Missão</h3>
               <p className="text-sm sm:text-base text-muted-foreground leading-relaxed">
@@ -51,7 +51,7 @@ const About = () => {
               </p>
             </div>
 
-            <div className="bg-card rounded-xl shadow-md p-6 sm:p-8 border border-border">
+            <div className="bg-card rounded-xl shadow-md p-5 sm:p-6 md:p-8 border border-border">
               <Target className="h-8 w-8 sm:h-10 sm:w-10 text-primary mb-3 sm:mb-4" />
               <h3 className="text-lg sm:text-xl font-semibold text-card-foreground mb-2 sm:mb-3">Visão</h3>
               <p className="text-sm sm:text-base text-muted-foreground leading-relaxed">
@@ -61,15 +61,15 @@ const About = () => {
           </div>
 
           {/* Imagem decorativa */}
-          <div className="mb-8 rounded-xl overflow-hidden shadow-lg">
+          <div className="mb-6 sm:mb-8 rounded-xl overflow-hidden shadow-lg">
             <img 
               src={aboutImage} 
               alt="Documentos previdenciários e materiais de trabalho"
-              className="w-full h-48 sm:h-64 lg:h-80 object-cover"
+              className="w-full h-40 sm:h-48 md:h-64 lg:h-80 object-cover"
             />
           </div>
 
-          <div className="bg-card rounded-xl shadow-md p-6 sm:p-8 mt-4 sm:mt-6 border border-border">
+          <div className="bg-card rounded-xl shadow-md p-5 sm:p-6 md:p-8 mt-4 sm:mt-6 border border-border">
             <h3 className="text-lg sm:text-xl font-semibold text-card-foreground mb-4 sm:mb-6 text-center">Nossos valores</h3>
             <div className="grid sm:grid-cols-2 gap-4 sm:gap-6">
               <div>

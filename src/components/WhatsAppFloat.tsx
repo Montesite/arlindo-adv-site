@@ -10,13 +10,13 @@ const WhatsAppFloat = () => {
       href={whatsappUrl}
       target="_blank"
       rel="noopener noreferrer"
-      className="fixed bottom-6 right-6 z-50 transition-transform hover:scale-110"
+      className="fixed bottom-4 right-4 sm:bottom-6 sm:right-6 lg:bottom-8 lg:right-8 z-50 transition-transform hover:scale-110 active:scale-95"
       aria-label="Fale conosco pelo WhatsApp"
     >
       <img 
         src={whatsappIcon} 
         alt="WhatsApp" 
-        className="w-14 h-14 sm:w-16 sm:h-16 drop-shadow-lg"
+        className="w-12 h-12 sm:w-14 sm:h-14 md:w-16 md:h-16 lg:w-18 lg:h-18 drop-shadow-lg"
       />
     </a>
   );

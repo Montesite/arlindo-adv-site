@@ -15,7 +15,7 @@ const Hero = () => {
   };
 
   return (
-    <section id="hero" className="relative pt-20 sm:pt-28 lg:pt-32 pb-12 sm:pb-16 lg:pb-20 px-4 sm:px-6 lg:px-8 overflow-hidden">
+    <section id="hero" className="relative pt-20 sm:pt-24 md:pt-28 lg:pt-32 xl:pt-36 pb-10 sm:pb-12 md:pb-16 lg:pb-20 px-4 sm:px-6 lg:px-8 overflow-hidden">
       <div 
         className="absolute inset-0 bg-cover bg-center bg-no-repeat"
         style={{ backgroundImage: `url(${heroBackground})` }}
@@ -24,27 +24,27 @@ const Hero = () => {
       
       <div className="container mx-auto relative z-10">
         <div className="max-w-4xl mx-auto text-center">
-          <div className="mb-6 sm:mb-8 animate-fade-in">
+          <div className="mb-4 sm:mb-6 md:mb-8 animate-fade-in">
             <img 
               src="/logo.png" 
               alt="Arlindo Antonio Bolzan Advogados Associados" 
-              className="h-24 sm:h-28 lg:h-32 w-auto mx-auto mb-4 sm:mb-6"
+              className="h-20 sm:h-24 md:h-28 lg:h-32 xl:h-36 w-auto mx-auto mb-3 sm:mb-4 md:mb-6"
             />
           </div>
 
-          <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl xl:text-6xl font-bold text-foreground mb-4 sm:mb-6 animate-fade-in px-2">
+          <h1 className="text-xl sm:text-2xl md:text-3xl lg:text-4xl xl:text-5xl 2xl:text-6xl font-bold text-foreground mb-3 sm:mb-4 md:mb-6 animate-fade-in px-2">
             Arlindo Antonio Bolzan Advogados Associados
           </h1>
 
-          <h2 className="text-base sm:text-lg md:text-xl lg:text-2xl text-muted-foreground mb-6 sm:mb-8 animate-fade-in px-2 leading-relaxed">
+          <h2 className="text-sm sm:text-base md:text-lg lg:text-xl xl:text-2xl text-muted-foreground mb-5 sm:mb-6 md:mb-8 animate-fade-in px-2 leading-relaxed max-w-3xl mx-auto">
             Excelência em direito previdenciário desde 1986, defendendo seus direitos com tradição, ética e comprometimento
           </h2>
 
-          <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 justify-center mb-8 sm:mb-12 animate-fade-in px-2">
+          <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 md:gap-5 justify-center mb-6 sm:mb-8 md:mb-10 lg:mb-12 animate-fade-in px-2">
             <Button 
               size="lg"
               asChild
-              className="bg-[#25D366] text-white hover:bg-[#20BA5A] shadow-lg"
+              className="bg-[#25D366] text-white hover:bg-[#20BA5A] shadow-lg text-sm sm:text-base"
             >
               <a 
                 href="https://wa.me/555532217525?text=Olá!%20Gostaria%20de%20falar%20sobre%20serviços%20de%20advocacia%20previdenciária."
@@ -60,28 +60,28 @@ const Hero = () => {
               size="lg"
               variant="outline"
               onClick={() => scrollToSection("sobre")}
-              className="border-primary/60 text-primary hover:bg-primary/10"
+              className="border-primary/60 text-primary hover:bg-primary/10 text-sm sm:text-base"
             >
               Conheça nossa história
             </Button>
           </div>
 
-          <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 sm:gap-6 max-w-3xl mx-auto animate-fade-in px-2">
-            <div className="flex flex-col items-center p-4 sm:p-6 rounded-lg bg-card border border-border shadow-sm hover:shadow-md transition-shadow">
-              <Scale className="h-8 sm:h-10 w-8 sm:w-10 text-primary mb-2 sm:mb-3" />
-              <h3 className="font-semibold text-card-foreground mb-1 sm:mb-2 text-sm sm:text-base">Tradição</h3>
+          <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 sm:gap-4 md:gap-6 max-w-3xl mx-auto animate-fade-in px-2">
+            <div className="flex flex-col items-center p-3 sm:p-4 md:p-6 rounded-lg bg-card border border-border shadow-sm hover:shadow-md transition-shadow">
+              <Scale className="h-7 sm:h-8 md:h-10 w-7 sm:w-8 md:w-10 text-primary mb-2 sm:mb-3" />
+              <h3 className="font-semibold text-card-foreground mb-1 sm:mb-2 text-xs sm:text-sm md:text-base">Tradição</h3>
               <p className="text-xs sm:text-sm text-muted-foreground text-center">Mais de 35 anos de experiência</p>
             </div>
             
-            <div className="flex flex-col items-center p-4 sm:p-6 rounded-lg bg-card border border-border shadow-sm hover:shadow-md transition-shadow">
-              <Shield className="h-8 sm:h-10 w-8 sm:w-10 text-primary mb-2 sm:mb-3" />
-              <h3 className="font-semibold text-card-foreground mb-1 sm:mb-2 text-sm sm:text-base">Ética</h3>
+            <div className="flex flex-col items-center p-3 sm:p-4 md:p-6 rounded-lg bg-card border border-border shadow-sm hover:shadow-md transition-shadow">
+              <Shield className="h-7 sm:h-8 md:h-10 w-7 sm:w-8 md:w-10 text-primary mb-2 sm:mb-3" />
+              <h3 className="font-semibold text-card-foreground mb-1 sm:mb-2 text-xs sm:text-sm md:text-base">Ética</h3>
               <p className="text-xs sm:text-sm text-muted-foreground text-center">Transparência e integridade</p>
             </div>
             
-            <div className="flex flex-col items-center p-4 sm:p-6 rounded-lg bg-card border border-border shadow-sm hover:shadow-md transition-shadow">
-              <Award className="h-8 sm:h-10 w-8 sm:w-10 text-primary mb-2 sm:mb-3" />
-              <h3 className="font-semibold text-card-foreground mb-1 sm:mb-2 text-sm sm:text-base">Excelência</h3>
+            <div className="flex flex-col items-center p-3 sm:p-4 md:p-6 rounded-lg bg-card border border-border shadow-sm hover:shadow-md transition-shadow">
+              <Award className="h-7 sm:h-8 md:h-10 w-7 sm:w-8 md:w-10 text-primary mb-2 sm:mb-3" />
+              <h3 className="font-semibold text-card-foreground mb-1 sm:mb-2 text-xs sm:text-sm md:text-base">Excelência</h3>
               <p className="text-xs sm:text-sm text-muted-foreground text-center">Comprometimento total</p>
             </div>
           </div>

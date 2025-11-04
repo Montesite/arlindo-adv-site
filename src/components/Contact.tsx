@@ -5,28 +5,28 @@ import whatsappIcon from "@/assets/whatsapp-icon.png";
 
 const Contact = () => {
   return (
-    <section id="contato" className="py-12 sm:py-16 lg:py-20 px-4 sm:px-6 lg:px-8 bg-muted/30">
+    <section id="contato" className="py-10 sm:py-12 md:py-16 lg:py-20 px-4 sm:px-6 lg:px-8 bg-muted/30">
       <div className="container mx-auto">
         <div className="max-w-5xl mx-auto">
-          <div className="text-center mb-10 sm:mb-12 lg:mb-16">
-            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-foreground mb-3 sm:mb-4">Entre em contato</h2>
-            <div className="w-16 sm:w-20 h-1 bg-primary mx-auto mb-4 sm:mb-6"></div>
+          <div className="text-center mb-8 sm:mb-10 md:mb-12 lg:mb-16">
+            <h2 className="text-xl sm:text-2xl md:text-3xl lg:text-4xl font-bold text-foreground mb-3 sm:mb-4">Entre em contato</h2>
+            <div className="w-12 sm:w-16 md:w-20 h-1 bg-primary mx-auto mb-3 sm:mb-4 md:mb-6"></div>
             
             {/* Imagem decorativa */}
-            <div className="mb-6 rounded-xl overflow-hidden shadow-lg max-w-3xl mx-auto">
+            <div className="mb-4 sm:mb-6 rounded-xl overflow-hidden shadow-lg max-w-3xl mx-auto">
               <img 
                 src={contactImage} 
                 alt="Escritório de advocacia profissional"
-                className="w-full h-40 sm:h-48 lg:h-56 object-cover"
+                className="w-full h-32 sm:h-40 md:h-48 lg:h-56 object-cover"
               />
             </div>
             
-            <p className="text-base sm:text-lg text-muted-foreground px-4">
+            <p className="text-sm sm:text-base md:text-lg text-muted-foreground px-4">
               Estamos prontos para atender você e defender seus direitos previdenciários
             </p>
           </div>
 
-          <div className="grid lg:grid-cols-2 gap-6 sm:gap-8">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-5 sm:gap-6 md:gap-8">
             <div className="space-y-4 sm:space-y-6">
               <div className="bg-card rounded-xl shadow-md p-4 sm:p-6 border border-border">
                 <div className="flex items-start gap-3 sm:gap-4">
@@ -81,9 +81,9 @@ const Contact = () => {
               </div>
             </div>
 
-            <div className="bg-card rounded-xl shadow-md p-6 sm:p-8 border border-border flex flex-col justify-center">
-              <h3 className="text-xl sm:text-2xl font-semibold text-card-foreground mb-4 sm:mb-6">Agende uma consulta</h3>
-              <p className="text-sm sm:text-base text-muted-foreground mb-4 sm:mb-6 leading-relaxed">
+            <div className="bg-card rounded-xl shadow-md p-5 sm:p-6 md:p-8 border border-border flex flex-col justify-center">
+              <h3 className="text-lg sm:text-xl md:text-2xl font-semibold text-card-foreground mb-4 sm:mb-5 md:mb-6">Agende uma consulta</h3>
+              <p className="text-sm sm:text-base text-muted-foreground mb-4 sm:mb-5 md:mb-6 leading-relaxed">
                 Nossa equipe está pronta para analisar seu caso e oferecer a melhor solução jurídica para seus direitos previdenciários. Entre em contato conosco para agendar uma consulta.
               </p>
               <div className="space-y-4">

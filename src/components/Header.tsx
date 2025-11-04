@@ -38,23 +38,23 @@ const Header = () => {
         isScrolled ? "bg-background/95 backdrop-blur-md shadow-md" : "bg-background"
       }`}
     >
-      <div className="container mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex items-center justify-between h-16 sm:h-20">
+      <div className="container mx-auto px-3 sm:px-4 md:px-6 lg:px-8">
+        <div className="flex items-center justify-between h-14 sm:h-16 md:h-18 lg:h-20">
           <div className="flex items-center space-x-2 sm:space-x-3">
-            <img src="/logo.png" alt="Arlindo Antonio Bolzan Advogados Associados" className="h-10 sm:h-12 w-auto" />
+            <img src="/logo.png" alt="Arlindo Antonio Bolzan Advogados Associados" className="h-9 sm:h-10 md:h-11 lg:h-12 w-auto" />
             <div className="hidden lg:block">
-              <p className="text-sm font-semibold text-foreground">Arlindo Antonio Bolzan</p>
+              <p className="text-xs sm:text-sm font-semibold text-foreground">Arlindo Antonio Bolzan</p>
               <p className="text-xs text-muted-foreground">Advogados Associados</p>
             </div>
           </div>
 
-          <nav className="hidden md:flex items-center space-x-1">
+          <nav className="hidden md:flex items-center space-x-0.5 md:space-x-1">
             {navItems.map((item) => (
               <Button
                 key={item.id}
                 variant="ghost"
                 onClick={() => scrollToSection(item.id)}
-                className="text-foreground hover:text-primary hover:bg-primary/5"
+                className="text-foreground hover:text-primary hover:bg-primary/5 text-sm md:text-base px-2 md:px-4"
               >
                 {item.label}
               </Button>
